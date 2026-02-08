@@ -1,0 +1,6 @@
+com\example\jpahibernatelab\service\CurrencyService.class
+com\example\jpahibernatelab\entity\Currency.class
+com\example\jpahibernatelab\JpaHibernateLabApplication.class
+com\example\jpahibernatelab\entity\Category.class
+com\example\jpahibernatelab\repository\CategoryRepository.class
+com\example\jpahibernatelab\repository\CurrencyRepository.class
